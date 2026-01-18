@@ -1,0 +1,26 @@
+# Gradle
+.gradle/
+build/
+
+# Run directories
+run/
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Kotlin
+.kotlin/
+
+# Local env
+.env
